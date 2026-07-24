@@ -4,7 +4,7 @@ A powerful and intuitive cross-platform mobile application for tracking expenses
 
 Track your finances with ease. Categorize expenses, set budgets, generate reports, and gain insights into your spending habits with this modern, user-friendly expense tracking solution.
 
-## 🎯 Features
+## Features
 
 - **Expense Management** - Add, edit, and delete expenses with custom categories
 - **Budget Tracking** - Set monthly budgets and monitor spending against limits
@@ -17,7 +17,7 @@ Track your finances with ease. Categorize expenses, set budgets, generate report
 - **Dark Mode** - Beautiful dark mode support for better usability
 - **Notifications** - Budget alerts and spending reminders
 
-## 🛠 Tech Stack
+## Tech Stack
 
 ### Frontend Framework
 - **React 19.0** - UI library for building interactive interfaces
@@ -44,7 +44,7 @@ Track your finances with ease. Categorize expenses, set budgets, generate report
 - **ESLint 9.25** - Code quality and linting
 - **Babel 7.25** - JavaScript transpiler
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 MobileDev-ExpenseTracker-MobileApp/
@@ -71,7 +71,7 @@ MobileDev-ExpenseTracker-MobileApp/
 └── README.md                     # This file
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -141,7 +141,7 @@ Opens automatically in your default browser at `http://localhost:19000`
 2. Scan the QR code displayed in the terminal with your device camera
 3. App opens automatically in Expo Go
 
-## 📱 App Screens
+## App Screens
 
 ### Dashboard / Home Screen
 - Overview of total expenses for the month
@@ -180,7 +180,7 @@ Opens automatically in your default browser at `http://localhost:19000`
 - Privacy settings
 - About app information
 
-## 💾 Data Management
+## Data Management
 
 ### Local Storage
 - Expenses are stored locally using device storage
@@ -211,21 +211,21 @@ interface Budget {
 ### Categories
 
 Default categories include:
-- 🍔 Food & Dining
-- 🚗 Transportation
-- 🏠 Housing
-- 🎬 Entertainment
-- 🛍️ Shopping
-- 💊 Health & Fitness
-- 📚 Education
-- 💼 Work
-- 🎁 Gifts
-- ✈️ Travel
+- Food & Dining
+- Transportation
+- Housing
+- Entertainment
+- Shopping
+- Health & Fitness
+- Education
+- Work
+- Gifts
+- Travel
 - Other
 
 Users can create custom categories.
 
-## 🎨 UI Components
+## UI Components
 
 ### ExpenseCard
 Displays individual expense items with category icon, amount, date, and description.
@@ -263,7 +263,7 @@ Shows warnings when spending approaches budget limits.
 <BudgetAlert category="food" spent={450} limit={500} />
 ```
 
-## 🔧 Development
+## Development
 
 ### Code Organization
 
@@ -289,37 +289,37 @@ npm run reset-project
 
 This moves starter code to `app-example/` and creates a fresh `app/` directory.
 
-## 📊 Features Breakdown
+## Features Breakdown
 
 ### Expense Tracking
-- ✅ Add expenses with category, amount, date, and notes
-- ✅ Edit existing expenses
-- ✅ Delete expenses with confirmation
-- ✅ Attach receipts/images (optional)
-- ✅ Search and filter by multiple criteria
+- Add expenses with category, amount, date, and notes
+- Edit existing expenses
+- Delete expenses with confirmation
+- Attach receipts/images (optional)
+- Search and filter by multiple criteria
 
 ### Budget Management
-- ✅ Set monthly budgets per category
-- ✅ Visual progress indicators
-- ✅ Real-time spending updates
-- ✅ Budget override warnings
-- ✅ Historical budget tracking
+- Set monthly budgets per category
+- Visual progress indicators
+- Real-time spending updates
+- Budget override warnings
+- Historical budget tracking
 
 ### Analytics & Reports
-- ✅ Monthly expense summaries
-- ✅ Category-wise spending breakdown
-- ✅ Trend analysis over time
-- ✅ Comparison reports (month vs month)
-- ✅ Export capabilities (PDF, CSV, JSON)
+- Monthly expense summaries
+- Category-wise spending breakdown
+- Trend analysis over time
+- Comparison reports (month vs month)
+- Export capabilities (PDF, CSV, JSON)
 
 ### User Experience
-- ✅ Intuitive navigation with bottom tabs
-- ✅ Dark mode support
-- ✅ Haptic feedback for interactions
-- ✅ Quick add expense button
-- ✅ Responsive design for all screen sizes
+- Intuitive navigation with bottom tabs
+- Dark mode support
+- Haptic feedback for interactions
+- Quick add expense button
+- Responsive design for all screen sizes
 
-## 🚀 Deployment
+## Deployment
 
 ### Building for Production
 
@@ -347,7 +347,7 @@ eas build --platform web
 
 For detailed instructions, see [Expo Deployment Documentation](https://docs.expo.dev/deploy/build-project/)
 
-## 🧪 Testing
+## Testing
 
 ### Unit Testing (Recommended Setup)
 
@@ -361,7 +361,7 @@ npm install --save-dev jest @testing-library/react-native
 npm test
 ```
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### App won't start
 
@@ -400,7 +400,7 @@ npx expo start --port 19001
 - Clear Expo cache: `npx expo start -c`
 - Restart development server
 
-## 📚 Resources
+## Resources
 
 - [Expo Documentation](https://docs.expo.dev/) - Complete Expo guide
 - [React Native Docs](https://reactnative.dev/docs/getting-started) - React Native reference
@@ -408,7 +408,7 @@ npx expo start --port 19001
 - [React Navigation](https://reactnavigation.org/docs/getting-started) - Navigation documentation
 - [Expo Router](https://docs.expo.dev/router/introduction/) - File-based routing guide
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
@@ -416,17 +416,17 @@ npx expo start --port 19001
 4. Push to branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## 📝 License
+## License
 
 This project is open source and available under the MIT License.
 
-## 👤 Author
+## Author
 
 **Devyn Weir**
 - GitHub: [@webdevyn](https://github.com/webdevyn)
 - Portfolio: [webdevyn.github.io](https://webdevyn.github.io)
 
-## 📞 Support
+## Support
 
 For issues, questions, or feature requests, please open a GitHub Issue or contact via the portfolio website.
 
@@ -434,5 +434,5 @@ For issues, questions, or feature requests, please open a GitHub Issue or contac
 
 **Last Updated**: July 16, 2026  
 **Version**: 1.0.0  
-**Status**: In Development 🚀  
+**Status**: In Development  
 **Platform**: iOS, Android, Web
